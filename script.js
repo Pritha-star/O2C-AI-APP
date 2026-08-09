@@ -64,7 +64,7 @@ async function loadInvoices() {
     try {
 
         const response =
-            await fetch("http://localhost:3000/api/invoices");
+            await fetch("/api/invoices");
 
 
         if (!response.ok) {
@@ -107,7 +107,7 @@ async function loadSuppliers() {
     try {
 
         const response =
-            await fetch("http://localhost:3000/api/suppliers");
+            await fetch("/api/suppliers");
 
 
         if (!response.ok) {
@@ -390,25 +390,18 @@ async function generateAIAnalysis() {
 
 
         const response =
-            await fetch(
-                "http://localhost:3000/api/analyze",
-                {
+    await fetch("/api/analyze", {
+        method: "POST",
 
-                    method: "POST",
+        headers: {
+            "Content-Type":
+                "application/json"
+        },
 
-                    headers: {
-                        "Content-Type":
-                            "application/json"
-                    },
-
-                    body: JSON.stringify({
-
-                        invoices: invoices
-
-                    })
-
-                }
-            );
+        body: JSON.stringify({
+            invoices: invoices
+        })
+    });
 
 
         const data =
