@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>O2C AI Control Center</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <div class="sidebar">
+
+        <h1>O2C AI</h1>
+
+        <p class="subtitle">Control Center</p>
+
+
+        <div class="menu">
+
+            <button onclick="showSection('dashboard')">
+                📊 Dashboard
+            </button>
+
+            <button onclick="showSection('invoices')">
+                📄 Invoices
+            </button>
+
+            <button onclick="showSection('ai')">
+                🤖 AI Analysis
+            </button>
+
+            <button onclick="showSection('suppliers')">
+                🏢 Suppliers
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= MAIN AREA ================= -->
+
+    <div class="main">
+
+        <!-- HEADER -->
+
+        <header>
+
+            <div>
+                <h1>O2C AI Control Center</h1>
+
+                <p>
+                    Order to Cash - AI Business Management
+                </p>
+            </div>
+
+            <div class="manager">
+                👤 Finance Manager
+            </div>
+
+        </header>
+
+
+        <!-- ================= DASHBOARD ================= -->
+
+        <section id="dashboard" class="section">
+
+            <h2>📊 Dashboard</h2>
+
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Invoices</h3>
+                    <p id="totalInvoices">0</p>
+                </div>
+
+
+                <div class="card approved">
+                    <h3>Approved</h3>
+                    <p id="approvedInvoices">0</p>
+                </div>
+
+
+                <div class="card review">
+                    <h3>Need Review</h3>
+                    <p id="reviewInvoices">0</p>
+                </div>
+
+
+                <div class="card rejected">
+                    <h3>Rejected</h3>
+                    <p id="rejectedInvoices">0</p>
+                </div>
+
+            </div>
+
+
+            <div class="box">
+
+                <h2>Recent Invoices</h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Invoice ID</th>
+                            <th>Supplier</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="dashboardTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INVOICES ================= -->
+
+        <section id="invoices" class="section">
+
+            <h2>📄 Invoice Management</h2>
+
+
+            <div class="box">
+
+                <input
+                    type="text"
+                    id="searchInvoice"
+                    placeholder="Search invoice or supplier..."
+                    onkeyup="searchInvoices()"
+                >
+
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Invoice ID</th>
+                            <th>Supplier</th>
+                            <th>Amount</th>
+                            <th>PO Amount</th>
+                            <th>GR Amount</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="invoiceTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= AI ANALYSIS ================= -->
+
+        <section id="ai" class="section">
+
+            <h2>🤖 AI Analysis</h2>
+
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Invoices Analysed</h3>
+                    <p id="analysedCount">0</p>
+                </div>
+
+
+                <div class="card">
+                    <h3>High Risk</h3>
+                    <p id="highRisk">0</p>
+                </div>
+
+
+                <div class="card">
+                    <h3>Duplicates</h3>
+                    <p id="duplicates">0</p>
+                </div>
+
+            </div>
+
+
+            <div class="box ai-box">
+
+                <h2>AI Business Recommendation</h2>
+
+                <p>
+                    Analyse the invoice data using Gemini AI.
+                </p>
+
+
+                <button
+                    id="aiButton"
+                    class="ai-button"
+                    onclick="generateAIAnalysis()"
+                >
+                    🤖 Generate AI Analysis
+                </button>
+
+
+                <div id="aiResult" class="ai-result">
+
+                    Click the button to analyse the invoices.
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SUPPLIERS ================= -->
+
+        <section id="suppliers" class="section">
+
+            <h2>🏢 Supplier Management</h2>
+
+
+            <div class="box">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Supplier ID</th>
+                            <th>Supplier Name</th>
+                            <th>Rating</th>
+                            <th>Status</th>
+                            <th>Total Invoices</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="supplierTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- IMPORTANT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

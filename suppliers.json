@@ -1,0 +1,44 @@
+[
+    {
+        "id": "SUP001",
+        "name": "Tata Steel",
+        "rating": 4.5,
+        "status": "Active",
+        "invoices": 1
+    },
+    {
+        "id": "SUP002",
+        "name": "Reliance Industries",
+        "rating": 4.2,
+        "status": "Active",
+        "invoices": 1
+    },
+    {
+        "id": "SUP003",
+        "name": "JSW Steel",
+        "rating": 3.8,
+        "status": "Active",
+        "invoices": 1
+    },
+    {
+        "id": "SUP004",
+        "name": "Hindustan Zinc",
+        "rating": 4.1,
+        "status": "Active",
+        "invoices": 1
+    },
+    {
+        "id": "SUP005",
+        "name": "Vedanta Aluminium",
+        "rating": 3.5,
+        "status": "Active",
+        "invoices": 1
+    },
+    {
+        "id": "SUP006",
+        "name": "Mahindra Engineering",
+        "rating": 4.0,
+        "status": "Active",
+        "invoices": 1
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "id": "INV001",
+        "supplier": "Tata Steel",
+        "amount": 50000,
+        "poAmount": 50000,
+        "grAmount": 50000,
+        "status": "Approved"
+    },
+    {
+        "id": "INV002",
+        "supplier": "Reliance Industries",
+        "amount": 85000,
+        "poAmount": 90000,
+        "grAmount": 85000,
+        "status": "Need Review"
+    },
+    {
+        "id": "INV003",
+        "supplier": "JSW Steel",
+        "amount": 30000,
+        "poAmount": 30000,
+        "grAmount": 28000,
+        "status": "Need Review"
+    },
+    {
+        "id": "INV004",
+        "supplier": "Hindustan Zinc",
+        "amount": 45000,
+        "poAmount": 45000,
+        "grAmount": 45000,
+        "status": "Approved"
+    },
+    {
+        "id": "INV005",
+        "supplier": "Vedanta Aluminium",
+        "amount": 90000,
+        "poAmount": 90000,
+        "grAmount": 85000,
+        "status": "Rejected"
+    },
+    {
+        "id": "INV006",
+        "supplier": "Mahindra Engineering",
+        "amount": 65000,
+        "poAmount": 65000,
+        "grAmount": 65000,
+        "status": "Approved"
+    }
+]
