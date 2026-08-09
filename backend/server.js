@@ -80,8 +80,7 @@ app.get(
         try {
 
             const invoices =
-                readJSON("invoices.json");
-
+                readJSON("../invoices.json");
 
             res.json(invoices);
 
@@ -92,10 +91,8 @@ app.get(
             console.error(error);
 
             res.status(500).json({
-
                 error:
                     "Unable to load invoices"
-
             });
 
         }
@@ -115,8 +112,7 @@ app.get(
         try {
 
             const suppliers =
-                readJSON("suppliers.json");
-
+                readJSON("../suppliers.json");
 
             res.json(suppliers);
 
@@ -127,10 +123,8 @@ app.get(
             console.error(error);
 
             res.status(500).json({
-
                 error:
                     "Unable to load suppliers"
-
             });
 
         }
